@@ -53,6 +53,7 @@ Work is actively in progress, with periodic updates being added as new subsystem
 ## Future Phases
 - **Avionics Consoles:** Future development will include custom panels for the radio compass (ARK-5) and communication radio.
 
-## Media & Demos
-*(Add links or GIFs of your bench testing videos here)*
-* **RV-2 Radio Altimeter Mechanical Test:** [Watch Demo on YouTube]([https://youtu.be/8bui33GqmQY?si=2N6Uw29IdyoZYbht] [https://youtu.be/q7tWZlmsHiE?si=27g4xv4wN3w9T8gW]) — Bench test verifying the mechanical actuation of the moving scale and pointer needle.
+* ## Media & Demos
+* **Right Electrical Distribution Panel Test:** [Watch Demo on YouTube Shorts](https://youtube.com/shorts/-R25nLQ7j3c) — Functional test showing real-time hardware-to-simulator switch actuation in DCS World, including automatic state synchronization when the simulation is unpaused after changing physical switch positions during pause.
+* **IK-14 Oxygen Flow Indicator ("Blinker") Test:** [Watch Demo on YouTube](https://youtu.be/ACML4MuDFl0?si=A9Ghy_EHFBYSHi9F) — Functional bench test verifying the mechanical shutter actuation and movement range.
+* **RV-2 Radio Altimeter Mechanical Test:** [Watch Demo on YouTube](https://youtu.be/8bui33GqmQY?si=2N6Uw29IdyoZYbht https://youtu.be/q7tWZlmsHiE?si=27g4xv4wN3w9T8gW) — Bench test verifying the mechanical actuation of the moving scale and pointer needle.
