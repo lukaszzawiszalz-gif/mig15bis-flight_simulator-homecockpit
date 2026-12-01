@@ -55,4 +55,4 @@ Work is actively in progress, with periodic updates being added as new subsystem
 
 ## Media & Demos
 *(Add links or GIFs of your bench testing videos here)*
-https://youtube.com/shorts/-R25nLQ7j3c?feature=share 
+* **RV-2 Radio Altimeter Mechanical Test:** [Watch Demo on YouTube]([https://youtu.be/8bui33GqmQY?si=2N6Uw29IdyoZYbht] [https://youtu.be/q7tWZlmsHiE?si=27g4xv4wN3w9T8gW]) — Bench test verifying the mechanical actuation of the moving scale and pointer needle.
